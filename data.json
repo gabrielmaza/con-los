@@ -1,0 +1,18 @@
+{
+  "pages": [
+    { "url": "https://docs.div.zone/docs/tutorial-web-development-from-zero/html-css-javascript-history", "clicks": 20, "impressions": 1774, "ctr": 1.13, "position": 8.53 },
+    { "url": "https://docs.div.zone/docs/html-basics/forms", "clicks": 0, "impressions": 1053, "ctr": 0.0, "position": 9.31 },
+    { "url": "https://docs.div.zone/docs/html/html-exercises/exercise-149", "clicks": 9, "impressions": 643, "ctr": 7.62, "position": 7.66 },
+    { "url": "https://docs.div.zone/docs/tutorial-web-development-from-zero/intro", "clicks": 1, "impressions": 633, "ctr": 0.16, "position": 14.69 },
+    { "url": "https://docs.div.zone/en/docs/tutorial-web-development-from-zero/html-css-javascript-history", "clicks": 5, "impressions": 578, "ctr": 0.87, "position": 10.42 },
+    { "url": "https://docs.div.zone/docs/html/html-basics/semantic-tags", "clicks": 0, "impressions": 569, "ctr": 0.0, "position": 9.04 },
+    { "url": "https://docs.div.zone/docs/html-exercises/exercise-21", "clicks": 1, "impressions": 553, "ctr": 0.18, "position": 41.14 },
+    { "url": "https://docs.div.zone/docs/html/html-basics/basic-structure", "clicks": 0, "impressions": 533, "ctr": 0.0, "position": 32.59 },
+    { "url": "https://docs.div.zone/docs/css/css-advanced/flex-box", "clicks": 0, "impressions": 517, "ctr": 0.0, "position": 22.21 },
+    { "url": "https://docs.div.zone/docs/html/html-basics/forms1", "clicks": 1, "impressions": 471, "ctr": 0.21, "position": 22.49 },
+    { "url": "https://div.zone/", "clicks": 84, "impressions": 422, "ctr": 19.91, "position": 6.1 },
+    { "url": "https://docs.div.zone/docs/javascript-basics/dom-events", "clicks": 2, "impressions": 267, "ctr": 0.75, "position": 13.84 },
+    { "url": "https://docs.div.zone/docs/tutorial-web-development-from-zero/ethics-and-responsibility-in-web-development", "clicks": 2, "impressions": 188, "ctr": 1.06, "position": 10.32 },
+    { "url": "https://docs.div.zone/docs/js-exercises/exercise-152", "clicks": 2, "impressions": 174, "ctr": 1.15, "position": 5.89 }
+  ]
+}
